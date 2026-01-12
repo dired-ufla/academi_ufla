@@ -260,3 +260,6 @@ $string['topRight'] = 'اعلى اليمين';
 $string['url'] = 'URL';
 $string['urldesc'] = 'أدخل عنوان URL لتعيين الرابط لعنوان ميزة هذا الموقع {$a->block}';
 $string['viewallcourses'] = 'عرض جميع الدورات';
+$string['navigationheading'] = 'الملاحة';
+$string['showusernamenavbar'] = 'عرض اسم المستخدم في شريط التنقل';
+$string['showusernamenavbar_desc'] = 'عند التمكين، سيتم عرض اسم المستخدم في شريط التنقل بجانب صورة ملف تعريف المستخدم.';

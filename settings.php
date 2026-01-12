@@ -30,6 +30,8 @@ if ($ADMIN->fulltree) {
     $settings = new theme_boost_admin_settingspage_tabs('themesettingacademi', get_string('configtitle', 'theme_academi'));
     // General Settings.
     include(dirname(__FILE__) . '/settings/general.php');
+    // Navigation Settings.
+    include(dirname(__FILE__) . '/settings/navigation.php');
     // Home slider Settings.
     include(dirname(__FILE__) . '/settings/homeslider.php');
     // Promoted courses Settings.

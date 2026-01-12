@@ -114,6 +114,9 @@
             {{{ output.search_box }}}
             {{{ output.navbar_plugin_output }}}
             <div class="d-flex align-items-stretch usermenu-container" data-region="usermenu">
+                {{#showusernamenavbar}}
+                    <span class="username-display d-flex align-items-center mr-2">{{username}}</span>
+                {{/showusernamenavbar}}
                 {{#usermenu}}
                     {{> core/user_menu }}
                 {{/usermenu}}

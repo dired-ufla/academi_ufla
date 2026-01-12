@@ -113,4 +113,6 @@ $templatecontext += [
     'overflow' => $overflow,
     'headercontent' => $headercontent,
     'addblockbutton' => $addblockbutton,
+    'showusernamenavbar' => theme_academi_get_setting('showusernamenavbar'),
+    'username' => $USER->firstname . ' ' . $USER->lastname,
 ];

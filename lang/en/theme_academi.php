@@ -263,3 +263,6 @@ $string['topRight'] = 'TopRight';
 $string['url'] = 'URL';
 $string['urldesc'] = 'Enter the URL to set the link for the title of this site feature {$a->block}';
 $string['viewallcourses'] = 'View all courses';
+$string['navigationheading'] = 'Navigation';
+$string['showusernamenavbar'] = 'Show username in navbar';
+$string['showusernamenavbar_desc'] = 'When enabled, the username will be displayed in the navigation bar next to the user profile picture.';
