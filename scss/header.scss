@@ -1,8 +1,39 @@
+// Custom variables
+$navbar-extra-top-height: 50px;
+
 /* Header */
+#navbar-extra-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: $navbar-extra-top-height;
+    background-color: lighten($primary, 20%);
+    z-index: 1030;
+}
+
+
+#topofscroll {
+    .btn.icon-no-margin {
+        margin-top: $navbar-extra-top-height;
+    }
+
+    #page-header {
+        padding-top: $navbar-extra-top-height;
+    }
+}
+
+#page-content {
+    padding-top: $navbar-extra-top-height;
+}
+
+
 #header {
     border-bottom: 1px solid $color_whisper;
     background: $primary;
     &.navbar.fixed-top {
+        top: $navbar-extra-top-height;
         #usernavigation .nav-link {
             padding: 0 5px;
             border: 0;
